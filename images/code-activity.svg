@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="556" viewBox="0 0 900 556" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
-<title id="t">Daily code activity, Nov 12 to Dec 11</title>
-<desc id="d">3,308 lines added, 9 deleted, 2 commits on 1 of 30 days.</desc>
+<title id="t">Daily code activity, Nov 13 to Dec 12</title>
+<desc id="d">0 lines added, 0 deleted, 0 commits on 0 of 30 days.</desc>
 <defs>
 <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
 <linearGradient id="add" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
@@ -11,91 +11,91 @@
 <rect x=".5" y=".5" width="899" height="555" rx="14" fill="url(#glow)"/>
 <rect x="28" y="26" width="4" height="46" rx="2" fill="url(#brand)"/>
 <text x="44" y="46" font-size="23" font-weight="700" fill="#e2e8f0">Daily code activity</text>
-<text x="44" y="68" font-size="14" fill="#94a3b8">Last 30 days · Nov 12 – Dec 11, 2026 · UTC</text>
+<text x="44" y="68" font-size="14" fill="#94a3b8">Last 30 days · Nov 13 – Dec 12, 2026 · UTC</text>
 <rect x="722" y="32" width="150" height="30" rx="15" fill="#38bdf8" fill-opacity=".1" stroke="#38bdf8" stroke-opacity=".4"/>
 <text x="797" y="52" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle" letter-spacing=".5">Public + private</text>
 <rect x="28.0" y="100" width="159.2" height="92" rx="10" fill="#111827" stroke="#1f2937"/>
 <rect x="28.0" y="118" width="4" height="56" rx="2" fill="#38bdf8"/>
 <text x="48.0" y="127" font-size="12" font-weight="600" fill="#94a3b8" letter-spacing="1">LINES ADDED</text>
-<text x="48.0" y="161" font-size="28" font-weight="700" fill="#e2e8f0">+3,308</text>
-<text x="48.0" y="181" font-size="13" fill="#94a3b8">peak day Nov 12</text>
+<text x="48.0" y="161" font-size="28" font-weight="700" fill="#e2e8f0">0</text>
+<text x="48.0" y="181" font-size="13" fill="#94a3b8">no activity</text>
 <rect x="199.2" y="100" width="159.2" height="92" rx="10" fill="#111827" stroke="#1f2937"/>
 <rect x="199.2" y="118" width="4" height="56" rx="2" fill="#a78bfa"/>
 <text x="219.2" y="127" font-size="12" font-weight="600" fill="#94a3b8" letter-spacing="1">LINES DELETED</text>
-<text x="219.2" y="161" font-size="28" font-weight="700" fill="#e2e8f0">−9</text>
-<text x="219.2" y="181" font-size="13" fill="#94a3b8">peak day Nov 12</text>
+<text x="219.2" y="161" font-size="28" font-weight="700" fill="#e2e8f0">0</text>
+<text x="219.2" y="181" font-size="13" fill="#94a3b8">no activity</text>
 <rect x="370.4" y="100" width="159.2" height="92" rx="10" fill="#111827" stroke="#1f2937"/>
 <rect x="370.4" y="118" width="4" height="56" rx="2" fill="url(#brand)"/>
 <text x="390.4" y="127" font-size="12" font-weight="600" fill="#94a3b8" letter-spacing="1">NET CHANGE</text>
-<text x="390.4" y="161" font-size="28" font-weight="700" fill="#e2e8f0">+3,299</text>
+<text x="390.4" y="161" font-size="28" font-weight="700" fill="#e2e8f0">0</text>
 <text x="390.4" y="181" font-size="13" fill="#94a3b8">added − deleted</text>
 <rect x="541.6" y="100" width="159.2" height="92" rx="10" fill="#111827" stroke="#1f2937"/>
 <rect x="541.6" y="118" width="4" height="56" rx="2" fill="#818cf8"/>
 <text x="561.6" y="127" font-size="12" font-weight="600" fill="#94a3b8" letter-spacing="1">COMMITS</text>
-<text x="561.6" y="161" font-size="28" font-weight="700" fill="#e2e8f0">2</text>
-<text x="561.6" y="181" font-size="13" fill="#94a3b8">2.0 per active day</text>
+<text x="561.6" y="161" font-size="28" font-weight="700" fill="#e2e8f0">0</text>
+<text x="561.6" y="181" font-size="13" fill="#94a3b8">no activity</text>
 <rect x="712.8" y="100" width="159.2" height="92" rx="10" fill="#111827" stroke="#1f2937"/>
 <rect x="712.8" y="118" width="4" height="56" rx="2" fill="#818cf8"/>
 <text x="732.8" y="127" font-size="12" font-weight="600" fill="#94a3b8" letter-spacing="1">ACTIVE DAYS</text>
-<text x="732.8" y="161" font-size="28" font-weight="700" fill="#e2e8f0">1</text>
+<text x="732.8" y="161" font-size="28" font-weight="700" fill="#e2e8f0">0</text>
 <text x="732.8" y="181" font-size="13" fill="#94a3b8">of 30 days</text>
 <text x="28" y="232" font-size="16" font-weight="600" fill="#e2e8f0">Lines changed per day</text>
 <text x="872.0" y="232" font-size="13" fill="#94a3b8" text-anchor="end">Lines deleted</text>
 <rect x="769.2" y="223" width="10" height="10" rx="3" fill="#a78bfa"/>
 <text x="747.2" y="232" font-size="13" fill="#94a3b8" text-anchor="end">Lines added</text>
 <rect x="657.6" y="223" width="10" height="10" rx="3" fill="#38bdf8"/>
-<line x1="88" x2="872" y1="278.0" y2="278.0" stroke="#1f2937" stroke-dasharray="2 4"/>
-<text x="76" y="282.5" font-size="12.5" fill="#94a3b8" text-anchor="end">+2k</text>
-<line x1="88" x2="872" y1="446.0" y2="446.0" stroke="#1f2937" stroke-dasharray="2 4"/>
-<text x="76" y="450.5" font-size="12.5" fill="#94a3b8" text-anchor="end">−2k</text>
-<line x1="88" x2="872" y1="302.6" y2="302.6" stroke="#1f2937" stroke-dasharray="2 4"/>
-<text x="76" y="307.1" font-size="12.5" fill="#94a3b8" text-anchor="end">+1k</text>
-<line x1="88" x2="872" y1="421.4" y2="421.4" stroke="#1f2937" stroke-dasharray="2 4"/>
-<text x="76" y="425.9" font-size="12.5" fill="#94a3b8" text-anchor="end">−1k</text>
-<line x1="88" x2="872" y1="335.4" y2="335.4" stroke="#1f2937" stroke-dasharray="2 4"/>
-<text x="76" y="339.9" font-size="12.5" fill="#94a3b8" text-anchor="end">+200</text>
-<line x1="88" x2="872" y1="388.6" y2="388.6" stroke="#1f2937" stroke-dasharray="2 4"/>
-<text x="76" y="393.1" font-size="12.5" fill="#94a3b8" text-anchor="end">−200</text>
+<line x1="88" x2="872" y1="285.6" y2="285.6" stroke="#1f2937" stroke-dasharray="2 4"/>
+<text x="76" y="290.1" font-size="12.5" fill="#94a3b8" text-anchor="end">+50</text>
+<line x1="88" x2="872" y1="438.4" y2="438.4" stroke="#1f2937" stroke-dasharray="2 4"/>
+<text x="76" y="442.9" font-size="12.5" fill="#94a3b8" text-anchor="end">−50</text>
+<line x1="88" x2="872" y1="313.7" y2="313.7" stroke="#1f2937" stroke-dasharray="2 4"/>
+<text x="76" y="318.2" font-size="12.5" fill="#94a3b8" text-anchor="end">+20</text>
+<line x1="88" x2="872" y1="410.3" y2="410.3" stroke="#1f2937" stroke-dasharray="2 4"/>
+<text x="76" y="414.8" font-size="12.5" fill="#94a3b8" text-anchor="end">−20</text>
+<line x1="88" x2="872" y1="337.9" y2="337.9" stroke="#1f2937" stroke-dasharray="2 4"/>
+<text x="76" y="342.4" font-size="12.5" fill="#94a3b8" text-anchor="end">+5</text>
+<line x1="88" x2="872" y1="386.1" y2="386.1" stroke="#1f2937" stroke-dasharray="2 4"/>
+<text x="76" y="390.6" font-size="12.5" fill="#94a3b8" text-anchor="end">−5</text>
 <line x1="88" x2="872" y1="362" y2="362" stroke="#334155" stroke-width="1.2"/>
 <text x="76" y="366.5" font-size="12.5" fill="#94a3b8" text-anchor="end">0</text>
-<path d="M93.0 362.0V257.0A3.0 3.0 0 0 1 96.0 254.0H106.2A3.0 3.0 0 0 1 109.2 257.0V362.0Z" fill="url(#add)"/>
-<path d="M93.0 362.0V364.8A2.8 2.8 0 0 0 95.8 367.6H106.4A2.8 2.8 0 0 0 109.2 364.8V362.0Z" fill="url(#del)"/>
-<text x="101.1" y="500" font-size="13" text-anchor="middle" fill="#94a3b8">Nov 12</text>
+<circle cx="101.1" cy="362" r="2" fill="#334155"/>
+<text x="101.1" y="500" font-size="13" text-anchor="middle" fill="#94a3b8">Nov 13</text>
 <circle cx="127.2" cy="362" r="2" fill="#334155"/>
 <circle cx="153.3" cy="362" r="2" fill="#334155"/>
 <circle cx="179.5" cy="362" r="2" fill="#334155"/>
 <circle cx="205.6" cy="362" r="2" fill="#334155"/>
 <circle cx="231.7" cy="362" r="2" fill="#334155"/>
-<text x="231.7" y="500" font-size="13" text-anchor="middle" fill="#94a3b8">Nov 17</text>
+<text x="231.7" y="500" font-size="13" text-anchor="middle" fill="#94a3b8">Nov 18</text>
 <circle cx="257.9" cy="362" r="2" fill="#334155"/>
 <circle cx="284.0" cy="362" r="2" fill="#334155"/>
 <circle cx="310.1" cy="362" r="2" fill="#334155"/>
 <circle cx="336.3" cy="362" r="2" fill="#334155"/>
 <circle cx="362.4" cy="362" r="2" fill="#334155"/>
-<text x="362.4" y="500" font-size="13" text-anchor="middle" fill="#94a3b8">Nov 22</text>
+<text x="362.4" y="500" font-size="13" text-anchor="middle" fill="#94a3b8">Nov 23</text>
 <circle cx="388.5" cy="362" r="2" fill="#334155"/>
 <circle cx="414.7" cy="362" r="2" fill="#334155"/>
 <circle cx="440.8" cy="362" r="2" fill="#334155"/>
 <circle cx="466.9" cy="362" r="2" fill="#334155"/>
 <circle cx="493.1" cy="362" r="2" fill="#334155"/>
-<text x="493.1" y="500" font-size="13" text-anchor="middle" fill="#94a3b8">Nov 27</text>
+<text x="493.1" y="500" font-size="13" text-anchor="middle" fill="#94a3b8">Nov 28</text>
 <circle cx="519.2" cy="362" r="2" fill="#334155"/>
 <circle cx="545.3" cy="362" r="2" fill="#334155"/>
 <circle cx="571.5" cy="362" r="2" fill="#334155"/>
 <circle cx="597.6" cy="362" r="2" fill="#334155"/>
 <circle cx="623.7" cy="362" r="2" fill="#334155"/>
-<text x="623.7" y="500" font-size="13" text-anchor="middle" fill="#94a3b8">Dec 2</text>
+<text x="623.7" y="500" font-size="13" text-anchor="middle" fill="#94a3b8">Dec 3</text>
 <circle cx="649.9" cy="362" r="2" fill="#334155"/>
 <circle cx="676.0" cy="362" r="2" fill="#334155"/>
 <circle cx="702.1" cy="362" r="2" fill="#334155"/>
 <circle cx="728.3" cy="362" r="2" fill="#334155"/>
 <circle cx="754.4" cy="362" r="2" fill="#334155"/>
-<text x="754.4" y="500" font-size="13" text-anchor="middle" fill="#94a3b8">Dec 7</text>
+<text x="754.4" y="500" font-size="13" text-anchor="middle" fill="#94a3b8">Dec 8</text>
 <circle cx="780.5" cy="362" r="2" fill="#334155"/>
 <circle cx="806.7" cy="362" r="2" fill="#334155"/>
 <circle cx="832.8" cy="362" r="2" fill="#334155"/>
 <circle cx="858.9" cy="362" r="2" fill="#334155"/>
-<text x="858.9" y="500" font-size="13" text-anchor="middle" fill="#e2e8f0" font-weight="600">Dec 11</text>
+<text x="858.9" y="500" font-size="13" text-anchor="middle" fill="#e2e8f0" font-weight="600">Dec 12</text>
+<text x="480" y="344" font-size="15" fill="#94a3b8" text-anchor="middle">No commits in this period</text>
 <line x1="28" x2="872" y1="522" y2="522" stroke="#1f2937"/>
 <text x="28" y="543" font-size="12" fill="#94a3b8">Commits counted by author date (UTC) · bar height uses a square-root scale so small days stay visible</text>
 </svg>
